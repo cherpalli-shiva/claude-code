@@ -14,6 +14,14 @@ Done-for-you AI setup plus role-specific training for small businesses (5–50 s
 
 > Before putting these stats on the website or in emails, link each one to its original source. Unsourced numbers hurt credibility.
 
+## Chosen niches
+| Niche | Pack | Landing page | Lead offer |
+|---|---|---|---|
+| Home services (HVAC, plumbing, roofing…) | [niches/home-services.md](niches/home-services.md) | [site/home-services.html](site/home-services.html) | Starter: missed-call SMS + reviews |
+| Auto repair + independent dealers | [niches/auto-repair.md](niches/auto-repair.md) | [site/auto-repair.html](site/auto-repair.html) | Shops: Starter · Dealers: Growth |
+
+**Running 2 niches:** split daily outreach 10/10. After 3 weeks, put 80% of effort into whichever books more calls. Both share about 70% of the workflows (reviews, follow-ups, missed calls), so delivery work carries over.
+
 ## What's in this kit
 | File | Use it for |
 |---|---|
